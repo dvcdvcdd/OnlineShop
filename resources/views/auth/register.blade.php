@@ -1,6 +1,8 @@
 <x-layout title="Register">
 <form action="/register" method="POST" >
     @csrf
+    <div class="row justify-content-center col-auto">
+        <div class="col-md-5 card border-0 shadow-sm">
     <div class="mb-3">
         <label class="form-label">Nama</label>
             <input class="form-control"
@@ -22,5 +24,7 @@
         type="password" name="password_confirmation">
     </div>
       <button type="submit" class="btn btn-primary">Daftar</button>
+</div>
+      </div>
 </form>
 </x-layout>

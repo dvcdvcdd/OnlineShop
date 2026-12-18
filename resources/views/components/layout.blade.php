@@ -8,7 +8,7 @@
     <title>{{ $title }}</title>
     <link rel="stylesheet" href="{{ asset('bootstrap/css/bootstrap.min.css') }}">
 </head>
-<body>
+<body class="bg-light">
     <main class="container mt-4">
         {{ $slot }}
     </main>
