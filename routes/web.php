@@ -1,11 +1,11 @@
 <?php
 
 use Illuminate\Support\Facades\Route;
-use App\Http\Controllers\AuthController;
 
 Route::get('/', function () {
-    return view('home');
+    return view('welcome');
 });
 
-Route::get('register', [AuthController::class, 'showRegister']);
-Route::post('register',[AuthController::class, 'showRegister']);
+Route::prefix('admin')->middleware(['auth', 'admin'])->group(function () {
+    Route::get('/', fn () => 'Selamat datang di dashboard Admin')->name('admin.dashboard');
+});
